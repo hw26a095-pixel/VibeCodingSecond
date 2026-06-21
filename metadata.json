@@ -1,0 +1,6 @@
+{
+  "name": "銀河戦争シミュレーションゲーム 仕様書定義",
+  "description": "銀河・戦争をテーマにしたターン制シミュレーションゲームのゲームデザイン仕様書。他のAIでの制作を想定したクリーンな仕様定義。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
